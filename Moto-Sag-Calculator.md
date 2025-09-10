@@ -66,6 +66,5 @@ Esta PWA permite calcular el **sag estático** y el **sag dinámico** de una mot
 
 ## 📚 Roadmap Futuro
 
-- 🔧 Integración con sensores Bluetooth para lectura automática
 - 📈 Exportación de datos en CSV para análisis
-- 🧠 Modo experto con simulación de comportamiento dinámico
+- 🧠 Guardado de datos por usuario
